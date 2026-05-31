@@ -18,70 +18,41 @@
       --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem;
       --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem;
       --radius-sm: 0.375rem; --radius-md: 0.5rem; --radius-lg: 0.75rem; --radius-xl: 1rem; --radius-full: 9999px;
-      --color-bg: #f7f6f2; --color-surface: #fbfbf9; --color-surface-2: #f3f0ec; --color-border: #d4d1ca;
-      --color-text: #28251d; --color-text-muted: #6f6b62; --color-text-faint: #9d988f; --color-text-inverse: #f9f8f4;
-      --color-primary: #01696f; --color-primary-hover: #0c4e54; --color-primary-highlight: #dbe9e8;
-      --color-success: #437a22; --color-warning: #964219; --color-orange: #da7101; --color-purple: #7a39bb; --color-error:#a12c7b;
-      --shadow-sm: 0 1px 2px rgba(40,37,29,0.06); --shadow-md: 0 8px 24px rgba(40,37,29,0.08); --shadow-lg: 0 18px 40px rgba(40,37,29,0.12);
-      --font-display: 'Instrument Serif', Georgia, serif; --font-body: 'Inter', sans-serif;
-      --content: 1180px;
+      --color-bg: #f4f7fc; --color-surface: #ffffff; --color-surface-2: #e9eef8; --color-border: #c7d3ea;
+      --color-text: #0f1728; --color-text-muted: #41506b; --color-text-faint: #74819a; --color-text-inverse: #ffffff;
+      --color-primary: #1f5fbf; --color-primary-hover: #184c99; --color-primary-highlight: #dce8fb;
+      --color-success: #2f7a48; --color-warning: #a25b10; --color-orange: #d97706; --color-purple: #3258a8; --color-error:#b4235c;
+      --shadow-sm: 0 1px 2px rgba(15,23,40,0.07); --shadow-md: 0 10px 24px rgba(15,23,40,0.10); --shadow-lg: 0 18px 40px rgba(15,23,40,0.16);
+      --font-display: 'Instrument Serif', Georgia, serif; --font-body: 'Inter', sans-serif; --content: 1180px;
     }
     [data-theme="dark"] {
-      --color-bg: #171614; --color-surface: #1c1b19; --color-surface-2: #252321; --color-border: #393836;
-      --color-text: #e3dfd8; --color-text-muted: #b6b1a8; --color-text-faint: #888278; --color-text-inverse: #171614;
-      --color-primary: #63a7b0; --color-primary-hover: #8fc2c8; --color-primary-highlight: #223436;
-      --color-success: #77b954; --color-warning: #d28a61; --color-orange: #f0a14a; --color-purple: #b48ae2; --color-error:#de7ec1;
-      --shadow-sm: 0 1px 2px rgba(0,0,0,0.25); --shadow-md: 0 8px 24px rgba(0,0,0,0.35); --shadow-lg: 0 18px 40px rgba(0,0,0,0.45);
+      --color-bg: #090d14; --color-surface: #111826; --color-surface-2: #182235; --color-border: #24314b;
+      --color-text: #f4f8ff; --color-text-muted: #b7c3d9; --color-text-faint: #7f8ca5; --color-text-inverse: #09111e;
+      --color-primary: #66a3ff; --color-primary-hover: #8ab8ff; --color-primary-highlight: #162849;
+      --color-success: #6bc08a; --color-warning: #f0ab4d; --color-orange: #ffb454; --color-purple: #7ca4ff; --color-error:#f176a5;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.32); --shadow-md: 0 8px 24px rgba(0,0,0,0.42); --shadow-lg: 0 18px 40px rgba(0,0,0,0.55);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body {
-      min-height: 100dvh; font-family: var(--font-body); font-size: var(--text-base); line-height: 1.55;
-      color: var(--color-text); background:
-      radial-gradient(circle at top right, color-mix(in srgb, var(--color-primary) 9%, transparent), transparent 32%),
-      linear-gradient(180deg, color-mix(in srgb, var(--color-surface-2) 68%, var(--color-bg)) 0%, var(--color-bg) 100%);
-    }
+    body { min-height: 100dvh; font-family: var(--font-body); font-size: var(--text-base); line-height: 1.55; color: var(--color-text); background: radial-gradient(circle at top right, color-mix(in srgb, var(--color-primary) 9%, transparent), transparent 32%), linear-gradient(180deg, color-mix(in srgb, var(--color-surface-2) 68%, var(--color-bg)) 0%, var(--color-bg) 100%); }
     button, input, textarea, select { font: inherit; color: inherit; }
     button { cursor: pointer; border: none; }
     textarea { resize: vertical; }
     .shell { max-width: var(--content); margin: 0 auto; padding: var(--space-4); }
-    .topbar {
-      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px);
-      background: color-mix(in srgb, var(--color-bg) 84%, transparent);
-      border-bottom: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-    }
+    .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px); background: color-mix(in srgb, var(--color-bg) 84%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent); }
     .topbar-inner { max-width: var(--content); margin: 0 auto; padding: var(--space-4); display: flex; gap: var(--space-4); align-items: center; justify-content: space-between; }
     .brand { display: flex; align-items: center; gap: var(--space-3); }
-    .logo {
-      width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
-      background: linear-gradient(135deg, var(--color-primary-highlight), color-mix(in srgb, var(--color-primary) 16%, var(--color-surface)));
-      box-shadow: var(--shadow-sm);
-    }
+    .logo { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, var(--color-primary-highlight), color-mix(in srgb, var(--color-primary) 16%, var(--color-surface))); box-shadow: var(--shadow-sm); }
     .brand h1 { font-size: var(--text-lg); line-height: 1.05; font-family: var(--font-display); font-weight: 400; }
     .brand p { color: var(--color-text-muted); font-size: var(--text-sm); }
     .topbar-actions { display: flex; gap: var(--space-2); flex-wrap: wrap; }
-    .icon-btn, .pill-btn {
-      min-height: 44px; padding: 0 var(--space-4); border-radius: var(--radius-full);
-      background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-      box-shadow: var(--shadow-sm);
-    }
+    .icon-btn, .pill-btn { min-height: 44px; padding: 0 var(--space-4); border-radius: var(--radius-full); background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent); box-shadow: var(--shadow-sm); }
     .icon-btn { width: 44px; padding: 0; display: grid; place-items: center; }
     .pill-btn.primary { background: var(--color-primary); color: var(--color-text-inverse); }
-    .hero {
-      padding: var(--space-8) 0 var(--space-6);
-      display: grid; grid-template-columns: 1.25fr 0.95fr; gap: var(--space-6);
-    }
-    .hero-card, .panel, .week-card, .day-card, .log-card, .metric-card {
-      background: color-mix(in srgb, var(--color-surface) 92%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent);
-      box-shadow: var(--shadow-md); border-radius: var(--radius-xl);
-    }
+    .hero { padding: var(--space-8) 0 var(--space-6); display: grid; grid-template-columns: 1.25fr 0.95fr; gap: var(--space-6); }
+    .hero-card, .panel, .week-card, .day-card, .log-card, .metric-card, .mobility-card { background: color-mix(in srgb, var(--color-surface) 92%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-md); border-radius: var(--radius-xl); }
     .hero-card { padding: var(--space-6); }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-4);
-      padding: 0.42rem 0.85rem; border-radius: var(--radius-full); background: var(--color-primary-highlight);
-      color: var(--color-primary); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;
-    }
+    .eyebrow { display: inline-flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-4); padding: 0.42rem 0.85rem; border-radius: var(--radius-full); background: var(--color-primary-highlight); color: var(--color-primary); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; }
     .hero h2 { font-family: var(--font-display); font-size: var(--text-2xl); line-height: 0.96; font-weight: 400; max-width: 10ch; }
     .hero-copy { margin-top: var(--space-4); max-width: 58ch; color: var(--color-text-muted); }
     .fun-banner { margin-top: var(--space-5); padding: var(--space-4); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-purple) 12%, var(--color-surface)); border: 1px solid color-mix(in srgb, var(--color-purple) 18%, transparent); }
@@ -92,930 +63,121 @@
     .metric-value { margin-top: var(--space-2); font-size: var(--text-xl); font-weight: 800; line-height: 1; }
     .hero-side { padding: var(--space-5); display: grid; gap: var(--space-4); align-content: start; }
     .hero-side h3, .section-title { font-size: var(--text-lg); line-height: 1.1; }
-    .hero-side ul { list-style: none; display: grid; gap: var(--space-3); }
-    .hero-side li {
-      padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface-2) 72%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
-    }
+    .hero-side ul, .mobility-list { list-style: none; display: grid; gap: var(--space-3); }
+    .hero-side li { padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface-2) 72%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent); }
     .layout { display: grid; grid-template-columns: 300px 1fr; gap: var(--space-6); padding-bottom: var(--space-16); }
     .panel { padding: var(--space-5); position: sticky; top: 96px; align-self: start; }
-    .stack { display: grid; gap: var(--space-4); }
-    .tab-shell { display: grid; gap: var(--space-5); }
+    .stack, .tab-shell { display: grid; gap: var(--space-4); }
     .tabs { display: flex; gap: var(--space-2); flex-wrap: wrap; }
-    .tab-btn {
-      min-height: 44px; padding: 0.8rem 1rem; border-radius: var(--radius-full);
-      background: color-mix(in srgb, var(--color-surface-2) 78%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent);
-      box-shadow: var(--shadow-sm); font-weight: 700;
-    }
+    .tab-btn { min-height: 44px; padding: 0.8rem 1rem; border-radius: var(--radius-full); background: color-mix(in srgb, var(--color-surface-2) 78%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-sm); font-weight: 700; }
     .tab-btn.active { background: var(--color-primary); color: var(--color-text-inverse); border-color: transparent; }
     .tab-panel { display: none; }
     .tab-panel.active { display: grid; gap: var(--space-5); }
-    .small { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .small, .mobility-note { font-size: var(--text-sm); color: var(--color-text-muted); }
     .progress-bar { height: 12px; border-radius: var(--radius-full); background: color-mix(in srgb, var(--color-text) 8%, transparent); overflow: hidden; }
     .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--color-primary), color-mix(in srgb, var(--color-primary) 72%, white)); border-radius: inherit; transition: width 220ms ease; }
     .week-nav { display: grid; gap: var(--space-2); }
-    .week-tab {
-      text-align: left; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg);
-      background: color-mix(in srgb, var(--color-surface-2) 74%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
-    }
+    .week-tab { text-align: left; padding: var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface-2) 74%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent); }
     .week-tab.active { background: var(--color-primary-highlight); border-color: color-mix(in srgb, var(--color-primary) 25%, transparent); }
-    .content { display: grid; gap: var(--space-5); }
-    .section-head { display: flex; justify-content: space-between; gap: var(--space-4); align-items: end; }
-    .weeks { display: grid; gap: var(--space-5); }
-    .week-card { padding: var(--space-5); display: grid; gap: var(--space-5); }
-    .week-header { display: flex; justify-content: space-between; gap: var(--space-4); align-items: start; }
+    .content, .weeks, .days { display: grid; gap: var(--space-5); }
+    .week-card, .mobility-card, .log-card, .day-card { padding: var(--space-5); display: grid; gap: var(--space-4); }
+    .week-header, .day-top, .section-head, .footer-row, .inline-actions { display: flex; justify-content: space-between; gap: var(--space-3); align-items: start; flex-wrap: wrap; }
     .week-title { font-size: var(--text-xl); font-family: var(--font-display); font-weight: 400; line-height: 1; }
     .week-focus { max-width: 42ch; color: var(--color-text-muted); margin-top: var(--space-2); }
-    .badge-row { display: flex; gap: var(--space-2); flex-wrap: wrap; }
-    .badge {
-      padding: 0.45rem 0.8rem; border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-      background: color-mix(in srgb, var(--color-text) 7%, transparent); color: var(--color-text-muted);
-    }
+    .badge-row, .readiness-row { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+    .badge { padding: 0.45rem 0.8rem; border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: color-mix(in srgb, var(--color-text) 7%, transparent); color: var(--color-text-muted); }
     .badge.success { background: color-mix(in srgb, var(--color-success) 16%, transparent); color: var(--color-success); }
     .badge.orange { background: color-mix(in srgb, var(--color-orange) 16%, transparent); color: var(--color-orange); }
     .badge.warning { background: color-mix(in srgb, var(--color-warning) 16%, transparent); color: var(--color-warning); }
     .badge.error { background: color-mix(in srgb, var(--color-error) 16%, transparent); color: var(--color-error); }
-    .days { display: grid; gap: var(--space-4); }
-    .day-card { padding: var(--space-4); display: grid; gap: var(--space-4); }
-    .day-top { display: flex; justify-content: space-between; gap: var(--space-3); align-items: start; }
     .day-name { font-weight: 800; font-size: var(--text-lg); line-height: 1.05; }
     .day-label { color: var(--color-text-muted); font-size: var(--text-sm); margin-top: var(--space-1); }
     .checkline { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
-    .day-check {
-      width: 22px; height: 22px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--color-primary) 38%, transparent);
-      background: transparent; display: inline-grid; place-items: center; flex: 0 0 auto;
-    }
+    .day-check { width: 22px; height: 22px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--color-primary) 38%, transparent); background: transparent; display: inline-grid; place-items: center; flex: 0 0 auto; }
     .day-check.checked { background: var(--color-primary); color: var(--color-text-inverse); }
-    .block-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
-    .micro-block {
-      padding: var(--space-3); border-radius: var(--radius-lg);
-      background: color-mix(in srgb, var(--color-surface-2) 78%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
-    }
-    .micro-block h5 { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); margin-bottom: var(--space-2); }
+    .block-grid, .field-grid, .summary-grid, .mobility-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
+    .micro-block, .mini-panel { padding: var(--space-4); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface-2) 78%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent); display: grid; gap: var(--space-3); }
+    .mini-title, .micro-block h5 { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); font-weight: 700; }
     .micro-block ul { padding-left: 1rem; display: grid; gap: 0.35rem; }
-    .micro-block li { color: var(--color-text); }
-    .daily-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--space-4); }
-    .mini-panel {
-      padding: var(--space-4); border-radius: var(--radius-lg);
-      background: color-mix(in srgb, var(--color-surface-2) 76%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
-      display: grid; gap: var(--space-3);
-    }
-    .mini-title { font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); font-weight: 700; }
-    .readiness-row { display: flex; gap: var(--space-2); flex-wrap: wrap; }
-    .readiness-btn {
-      min-height: 42px; padding: 0.7rem 0.95rem; border-radius: var(--radius-full);
-      background: color-mix(in srgb, var(--color-surface) 76%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-      font-size: var(--text-sm); font-weight: 700;
-    }
+    .daily-grid, .notes-row { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--space-4); }
+    .readiness-btn { min-height: 42px; padding: 0.7rem 0.95rem; border-radius: var(--radius-full); background: color-mix(in srgb, var(--color-surface) 76%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent); font-size: var(--text-sm); font-weight: 700; }
     .readiness-btn.active.green { background: color-mix(in srgb, var(--color-success) 18%, transparent); color: var(--color-success); border-color: color-mix(in srgb, var(--color-success) 28%, transparent); }
     .readiness-btn.active.yellow { background: color-mix(in srgb, var(--color-warning) 18%, transparent); color: var(--color-warning); border-color: color-mix(in srgb, var(--color-warning) 28%, transparent); }
     .readiness-btn.active.red { background: color-mix(in srgb, var(--color-error) 18%, transparent); color: var(--color-error); border-color: color-mix(in srgb, var(--color-error) 28%, transparent); }
-    .field-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-3); }
     .field { display: grid; gap: var(--space-2); }
     .field label { font-size: var(--text-sm); font-weight: 700; }
-    .field input, .field textarea, .field select {
-      width: 100%; min-height: 48px; padding: 0.85rem 0.95rem; border-radius: var(--radius-lg);
-      background: color-mix(in srgb, var(--color-surface) 84%, transparent);
-      border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-      outline: none;
-    }
+    .field input, .field textarea, .field select { width: 100%; min-height: 48px; padding: 0.85rem 0.95rem; border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface) 84%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent); outline: none; }
     .field textarea { min-height: 110px; }
     .field input:focus, .field textarea:focus, .field select:focus { border-color: color-mix(in srgb, var(--color-primary) 38%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 16%, transparent); }
-    .inline-actions { display: flex; gap: var(--space-2); flex-wrap: wrap; align-items: center; }
     .hint { font-size: var(--text-xs); color: var(--color-text-muted); }
-    .notes-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
-    .log-card { padding: var(--space-5); }
-    .footer-row { display: flex; gap: var(--space-3); flex-wrap: wrap; align-items: center; }
-    .status { color: var(--color-text-muted); font-size: var(--text-sm); }
-    .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
-    .summary-grid .metric-card { box-shadow: none; }
-    .skip-link {
-      position: absolute; left: -9999px; top: var(--space-3); background: var(--color-primary); color: var(--color-text-inverse);
-      padding: var(--space-3) var(--space-4); border-radius: var(--radius-full);
-    }
+    .pill-check { display: inline-flex; align-items: center; gap: var(--space-2); padding: 0.35rem 0.75rem; border-radius: var(--radius-full); font-size: var(--text-xs); background: color-mix(in srgb, var(--color-surface-2) 78%, transparent); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .pill-check input { width: 16px; height: 16px; }
+    .skip-link { position: absolute; left: -9999px; top: var(--space-3); background: var(--color-primary); color: var(--color-text-inverse); padding: var(--space-3) var(--space-4); border-radius: var(--radius-full); }
     .skip-link:focus { left: var(--space-3); z-index: 99; }
-    @media (max-width: 1080px) {
-      .hero, .layout, .notes-row, .block-grid, .summary-grid, .daily-grid { grid-template-columns: 1fr; }
-      .panel { position: static; }
-      .hero-grid, .field-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 720px) {
-      .topbar-inner, .shell { padding: var(--space-3); }
-      .hero-card, .hero-side, .week-card, .log-card, .panel, .day-card { padding: var(--space-4); }
-      .week-header, .day-top, .section-head { flex-direction: column; align-items: start; }
-      .topbar-actions { width: 100%; }
-      .pill-btn { flex: 1 1 auto; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { scroll-behavior: auto; transition: none !important; }
-    }
+    @media (max-width: 1080px) { .hero, .layout, .notes-row, .block-grid, .summary-grid, .daily-grid, .field-grid, .mobility-grid { grid-template-columns: 1fr; } .panel { position: static; } .hero-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 720px) { .topbar-inner, .shell { padding: var(--space-3); } .hero-card, .hero-side, .week-card, .log-card, .panel, .day-card, .mobility-card { padding: var(--space-4); } .week-header, .day-top, .section-head { flex-direction: column; align-items: start; } .topbar-actions { width: 100%; } .pill-btn { flex: 1 1 auto; } }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; transition: none !important; } }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <div class="logo" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Ainslee training logo">
-            <path d="M6 18c2-6 4-9 6-12 2 3 4 6 6 12"/>
-            <path d="M8.5 13.5h7"/>
-            <path d="M5 20h14"/>
-          </svg>
-        </div>
-        <div>
-          <h1>Ainslee Summer Block</h1>
-          <p>Weeks 1–4 volleyball app</p>
-        </div>
-      </div>
-      <div class="topbar-actions">
-        <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-        </button>
-        <button class="pill-btn" type="button" id="exportBtn">Export full log</button>
-        <button class="pill-btn primary" type="button" id="resetBtn">Reset checks</button>
-      </div>
-    </div>
-  </header>
-
+  <header class="topbar"><div class="topbar-inner"><div class="brand"><div class="logo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18c2-6 4-9 6-12 2 3 4 6 6 12"/><path d="M8.5 13.5h7"/><path d="M5 20h14"/></svg></div><div><h1>Ainslee Summer Block</h1><p>Tri-unity Defenders edition</p></div></div><div class="topbar-actions"><button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">☾</button><button class="pill-btn" type="button" id="exportBtn">Export full log</button><button class="pill-btn primary" type="button" id="resetBtn">Reset checks</button></div></div></header>
   <main id="main" class="shell">
-    <section class="hero">
-      <article class="hero-card">
-        <div class="eyebrow">Ainslee · 16 · Volleyball</div>
-        <h2>Build the base. Own the reps. Track the climb.</h2>
-        <p class="hero-copy">This first 4-week block is built to improve jump power, lower-body strength, shoulder durability, and repeat-effort conditioning. The point is not random hard work. The point is measurable progress with clean execution.</p>
-        <div class="fun-banner"><strong>Fun rule:</strong> every training day gets one playful challenge, goofy competition, or weird mini-game so the work stays sharp without getting stale.</div>
-        <div class="hero-grid">
-          <div class="metric-card">
-            <div class="metric-label">Sessions</div>
-            <div class="metric-value">20</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-label">Primary focus</div>
-            <div class="metric-value" style="font-size:var(--text-lg);">Power + durability</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-label">Check-off goal</div>
-            <div class="metric-value">85%</div>
-          </div>
-        </div>
-      </article>
-      <aside class="hero-side hero-card">
-        <div>
-          <h3>Rules for this block</h3>
-          <ul>
-            <li>Every rep is clean. Sloppy jumps and lazy footwork do not count.</li>
-            <li>Train hard, but leave 1 rep in the tank on strength lifts.</li>
-            <li>Log readiness, jump touch, and soreness after each session.</li>
-            <li>If knees or shoulders bark, modify volume immediately, not later.</li>
-          </ul>
-        </div>
-      </aside>
-    </section>
-
-    <section class="layout">
-      <aside class="panel stack">
-        <div>
-          <p class="small">Block progress</p>
-          <div class="metric-value" id="overallPercent">0%</div>
-        </div>
-        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="overallBar"></div></div>
-        <p class="small" id="progressText">0 of 20 sessions completed.</p>
-
-        <div class="stack">
-          <p class="small">View mode</p>
-          <div class="week-nav" id="sideTabs"></div>
-        </div>
-
-        <div class="stack">
-          <p class="small">Track these weekly</p>
-          <div class="summary-grid">
-            <div class="metric-card">
-              <div class="metric-label">Best touch</div>
-              <div class="metric-value" style="font-size:var(--text-lg);" id="bestTouch">—</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-label">Energy avg</div>
-              <div class="metric-value" style="font-size:var(--text-lg);" id="avgEnergy">—</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-label">Soreness avg</div>
-              <div class="metric-value" style="font-size:var(--text-lg);" id="avgSoreness">—</div>
-            </div>
-          </div>
-        </div>
-      </aside>
-
-      <div class="content">
-        <div class="section-head">
-          <div>
-            <p class="small">Weeks 1–4 plan</p>
-            <h3 class="section-title">Weekly structure</h3>
-          </div>
-          <p class="small">Home dashboard first. Then execute each week without clutter.</p>
-        </div>
-
-        <section class="tab-shell">
-          <div class="tabs" id="topTabs"></div>
-          <div id="tabPanels"></div>
-        </section>
-
-        <section class="notes-row">
-          <article class="log-card">
-            <p class="small">Block notes</p>
-            <h3 class="section-title">Global comments</h3>
-            <div class="field">
-              <label for="coachNotes">Coach / parent block notes</label>
-              <textarea id="coachNotes" placeholder="Example: Week 2 jump quality improved, but left knee got tight after repeated approach jumps."></textarea>
-            </div>
-            <div class="field">
-              <label for="athleteNotes">Ainslee block notes</label>
-              <textarea id="athleteNotes" placeholder="Example: Felt faster on transitions. Need to attack line more aggressively."></textarea>
-            </div>
-          </article>
-
-          <article class="log-card">
-            <p class="small">Block metrics</p>
-            <h3 class="section-title">Performance markers</h3>
-            <div class="field">
-              <label for="touchInput">Best approach touch this month</label>
-              <input id="touchInput" type="text" placeholder="Example: 9'2\&quot;" />
-            </div>
-            <div class="field">
-              <label for="energyInput">Average energy score (1-10)</label>
-              <input id="energyInput" type="number" min="1" max="10" step="0.1" placeholder="8.4" />
-            </div>
-            <div class="field">
-              <label for="sorenessInput">Average soreness score (1-10)</label>
-              <input id="sorenessInput" type="number" min="1" max="10" step="0.1" placeholder="3.2" />
-            </div>
-            <div class="footer-row" style="margin-top: var(--space-4);">
-              <button class="pill-btn primary" type="button" id="saveLogBtn">Save block notes</button>
-              <span class="status" id="saveStatus">Saved in this browser.</span>
-            </div>
-          </article>
-        </section>
-      </div>
-    </section>
+    <section class="hero"><article class="hero-card"><div class="eyebrow">Ainslee · 16 · Volleyball · Defenders</div><h2>Build the base. Own the reps. Track the climb.</h2><p class="hero-copy">This first 4-week block is built to improve jump power, lower-body strength, shoulder durability, and repeat-effort conditioning. The point is not random hard work. The point is measurable progress with clean execution.</p><div class="fun-banner"><strong>Defenders rule:</strong> every training day gets one playful challenge, goofy competition, or weird mini-game so the work stays sharp without getting stale.</div><div class="hero-grid"><div class="metric-card"><div class="metric-label">Sessions</div><div class="metric-value">20</div></div><div class="metric-card"><div class="metric-label">Primary focus</div><div class="metric-value" style="font-size:var(--text-lg);">Power + durability</div></div><div class="metric-card"><div class="metric-label">Check-off goal</div><div class="metric-value">85%</div></div></div></article><aside class="hero-side hero-card"><div><h3>Rules for this block</h3><ul><li>Every rep is clean. Sloppy jumps and lazy footwork do not count.</li><li>Train hard, but leave 1 rep in the tank on strength lifts.</li><li>Log readiness, jump touch, and soreness after each session.</li><li>If knees or shoulders bark, modify volume immediately, not later.</li></ul></div></aside></section>
+    <section class="layout"><aside class="panel stack"><div><p class="small">Block progress</p><div class="metric-value" id="overallPercent">0%</div></div><div class="progress-bar"><div class="progress-fill" id="overallBar"></div></div><p class="small" id="progressText">0 of 20 sessions completed.</p><div class="stack"><p class="small">View mode</p><div class="week-nav" id="sideTabs"></div></div><div class="stack"><p class="small">Track these weekly</p><div class="summary-grid"><div class="metric-card"><div class="metric-label">Best touch</div><div class="metric-value" style="font-size:var(--text-lg);" id="bestTouch">—</div></div><div class="metric-card"><div class="metric-label">Energy avg</div><div class="metric-value" style="font-size:var(--text-lg);" id="avgEnergy">—</div></div><div class="metric-card"><div class="metric-label">Soreness avg</div><div class="metric-value" style="font-size:var(--text-lg);" id="avgSoreness">—</div></div></div></div></aside><div class="content"><div class="section-head"><div><p class="small">Tri-unity Defenders weeks 1–4 plan</p><h3 class="section-title">Weekly structure</h3></div><p class="small">Home dashboard first. Then execute each week without clutter.</p></div><section class="tab-shell"><div class="tabs" id="topTabs"></div><div id="tabPanels"></div></section><section class="notes-row"><article class="log-card"><p class="small">Block notes</p><h3 class="section-title">Global comments</h3><div class="field"><label for="coachNotes">Coach / parent block notes</label><textarea id="coachNotes" placeholder="Example: Week 2 jump quality improved, but left knee got tight after repeated approach jumps."></textarea></div><div class="field"><label for="athleteNotes">Ainslee block notes</label><textarea id="athleteNotes" placeholder="Example: Felt faster on transitions. Need to attack line more aggressively."></textarea></div></article><article class="log-card"><p class="small">Block metrics</p><h3 class="section-title">Performance markers</h3><div class="field"><label for="touchInput">Best approach touch this month</label><input id="touchInput" type="text" placeholder="Example: 9'2\&quot;" /></div><div class="field"><label for="energyInput">Average energy score (1-10)</label><input id="energyInput" type="number" min="1" max="10" step="0.1" placeholder="8.4" /></div><div class="field"><label for="sorenessInput">Average soreness score (1-10)</label><input id="sorenessInput" type="number" min="1" max="10" step="0.1" placeholder="3.2" /></div><div class="footer-row" style="margin-top: var(--space-4);"><button class="pill-btn primary" type="button" id="saveLogBtn">Save block notes</button><span class="status" id="saveStatus">Saved in this browser.</span></div></article></section></div></section>
   </main>
-
   <script>
     const trainingPlan = [
-      {
-        week: 1,
-        goal: 'Movement quality, landing mechanics, and building rhythm.',
-        badges: ['Base week', 'Technique first'],
-        days: [
-          {
-            name: 'Monday',
-            type: 'Lower body power + strength',
-            fun: 'Beat the chalk mark',
-            funDrill: 'Give her 3 jump attempts to beat her best wall touch or chalk mark. If she wins, she picks the post-workout song.',
-            blocks: {
-              warmup: ['Dynamic warm-up, leg swings, ankle hops, lunges, band activation', '3 x 5 easy approach jumps, smooth not max'],
-              main: ['Approach jumps 3 x 5', 'Goblet squat 3 x 8', 'RDL 3 x 8', 'Split squat 3 x 8 / leg'],
-              finish: ['Plank 3 x 30 sec', 'Pallof press 3 x 12 / side', 'Log knees, hips, energy']
-            }
-          },
-          {
-            name: 'Tuesday',
-            type: 'Quickness + court movement',
-            fun: 'Mirror tag',
-            funDrill: 'Take turns leading 10-second mirror footwork battles. Add silly fake-outs and count who wins the most rounds.',
-            blocks: {
-              warmup: ['Mobility, skips, pogo hops, shuffle prep'],
-              main: ['10-yard sprints x 6', 'Lateral shuffle cone drill 4 rounds', 'Z-pattern court movement 5 reps'],
-              finish: ['Serve receive footwork 10 min', 'Easy band shoulder work 2 x 15']
-            }
-          },
-          {
-            name: 'Wednesday',
-            type: 'Recovery + shoulder durability',
-            fun: 'Trick-shot recovery day',
-            funDrill: 'Finish with 5-10 goofy volleyball trick shots: seated set to target, one-knee toss to bucket, or behind-the-back catch and reset.',
-            blocks: {
-              warmup: ['Bike or brisk walk 10 min', 'Light mobility flow'],
-              main: ['Band Y-T-W series 3 x 10', 'External rotation 3 x 12', 'Side plank 3 x 25 sec / side'],
-              finish: ['Breathing reset 5 min', 'Write one thing that felt better this week']
-            }
-          },
-          {
-            name: 'Thursday',
-            type: 'Posterior chain + jump mechanics',
-            fun: 'Serve target bingo',
-            funDrill: 'Create 4 court targets and let her call a bingo pattern. Every hit checks off a square. Misses mean a goofy dance before the next serve.',
-            blocks: {
-              warmup: ['Dynamic warm-up, glute activation, 2 x 10 line hops'],
-              main: ['Box jumps 3 x 5', 'Hip thrust 3 x 10', 'Single-leg RDL 3 x 8 / leg', '1-arm row 3 x 10 / side'],
-              finish: ['Dead bug 3 x 8 / side', 'Serve targets 25 reps']
-            }
-          },
-          {
-            name: 'Friday',
-            type: 'Volleyball skill + repeat-effort conditioning',
-            fun: 'Beat dad Friday',
-            funDrill: 'End with a competitive game to 7: target hits, toss-catch-react, or accuracy serving. Winner picks dessert, music, or recovery snack.',
-            blocks: {
-              warmup: ['Approach footwork walk-throughs 8 min'],
-              main: ['25 line attacks', '25 cross-court attacks', '20 roll shots / tips', '20 sec on / 40 sec off court shuttles x 6'],
-              finish: ['Cooldown and shoulder stretch', 'Rate energy and soreness']
-            }
-          }
-        ]
-      },
-      {
-        week: 2,
-        goal: 'Add force production while keeping landings and shoulder control sharp.',
-        badges: ['Load up a little', 'Still clean'],
-        days: [
-          {
-            name: 'Monday',
-            type: 'Power + squat emphasis',
-            fun: 'Jump ladder challenge',
-            funDrill: 'Make a ladder of touch targets. She climbs levels only if the landing is stuck clean for 2 seconds.',
-            blocks: {
-              warmup: ['Dynamic warm-up, hip openers, jump prep'],
-              main: ['Approach jumps 4 x 4', 'Front or goblet squat 4 x 6', 'RDL 3 x 8', 'Reverse lunge 3 x 8 / leg'],
-              finish: ['Plank 3 x 35 sec', 'Pallof press 3 x 12 / side']
-            }
-          },
-          {
-            name: 'Tuesday',
-            type: 'Acceleration + lateral speed',
-            fun: 'Coach says',
-            funDrill: 'Run movement commands like Simon Says with volleyball stances, drops, shuffles, and fake verbal cues to force reactions and laughs.',
-            blocks: {
-              warmup: ['Sprint mechanics, skips, quick feet'],
-              main: ['10-yard starts x 8', 'Lateral cone shuffle 5 rounds', 'Block jump to defensive drop x 5 sets'],
-              finish: ['Serve or pass skill 12 min', 'Band shoulder reset']
-            }
-          },
-          {
-            name: 'Wednesday',
-            type: 'Active recovery',
-            fun: 'Mobility draft',
-            funDrill: 'Let her draft 5 recovery moves from a list and build her own flow. Add one silly rule like doing one stretch while balancing on one foot.',
-            blocks: {
-              warmup: ['Walk, bike, or easy swim 12-15 min'],
-              main: ['Mobility flow 15 min', 'External rotation 3 x 12', 'Scap push-up 2 x 10'],
-              finish: ['Soft tissue / stretch', 'Short note on what felt tight']
-            }
-          },
-          {
-            name: 'Thursday',
-            type: 'Posterior chain + upper-back strength',
-            fun: 'Medicine ball chaos',
-            funDrill: 'Alternate med-ball slams with fast reaction catches or goofy non-dominant hand tosses to keep it athletic and loose.',
-            blocks: {
-              warmup: ['Glute activation, ankle hops, med-ball prep'],
-              main: ['Med-ball slams 3 x 6', 'Hip thrust 4 x 8', 'Single-leg RDL 3 x 8 / leg', '1-arm row 4 x 8 / side'],
-              finish: ['Side plank with leg lift 3 x 20 sec / side', 'Serve targets 30 reps']
-            }
-          },
-          {
-            name: 'Friday',
-            type: 'Attacking volume + conditioning',
-            fun: 'Hot-zone game',
-            funDrill: 'Assign points to court zones. She has to score 15 before conditioning ends. Add bonus points for weird calls like “rainbow shot” or “quiet feet winner.”',
-            blocks: {
-              warmup: ['Approach rhythm + arm swing 10 min'],
-              main: ['30 full approaches', '20 line swings', '20 cross swings', '20 sec on / 40 sec off court shuttles x 8'],
-              finish: ['Cooldown', 'Log best jump touch']
-            }
-          }
-        ]
-      },
-      {
-        week: 3,
-        goal: 'Turn the base into explosiveness and better repeat-effort under fatigue.',
-        badges: ['Build week', 'Intent matters'],
-        days: [
-          {
-            name: 'Monday',
-            type: 'Max intent jump day',
-            fun: '3-jump showdown',
-            funDrill: 'Each of you gets 3 max-effort jumps. Best clean jump wins. Loser does an embarrassing celebration for the winner.',
-            blocks: {
-              warmup: ['Dynamic prep, jump prep, ankle stiffness work'],
-              main: ['Approach jumps 5 x 3 max effort', 'Broad jump 3 x 4', 'Split squat 3 x 8 / leg', 'RDL 3 x 6'],
-              finish: ['Dead bug 3 x 10 / side', 'Band shoulder series 2 x 15']
-            }
-          },
-          {
-            name: 'Tuesday',
-            type: 'Court speed + transition work',
-            fun: 'Chaos cone calls',
-            funDrill: 'Call random colors, numbers, or goofy words that correspond to movement patterns so she has to react fast and laugh a little.',
-            blocks: {
-              warmup: ['Quick-feet ladder or line work, hip mobility'],
-              main: ['10-yard accelerations x 6', 'Z-pattern court drill 6 reps', 'Block jump to drop to approach x 6 sets'],
-              finish: ['Serve receive or platform work 15 min']
-            }
-          },
-          {
-            name: 'Wednesday',
-            type: 'Recovery + durability',
-            fun: 'Playlist mobility',
-            funDrill: 'She picks 3 songs. Mobility ends only when the playlist ends. One rule: each song needs one weird-but-safe movement challenge.',
-            blocks: {
-              warmup: ['Easy cardio 10 min'],
-              main: ['Mobility 15 min', 'Y-T-W series 3 x 12', 'External rotation 3 x 15', 'Side plank 3 x 30 sec'],
-              finish: ['Breathing reset and hydration check']
-            }
-          },
-          {
-            name: 'Thursday',
-            type: 'Strength maintenance + posterior chain',
-            fun: 'Target-pressure serving',
-            funDrill: 'If she hits 3 targets in a row, you owe her a point. If she misses 3 in a row, she picks your next coaching nickname.',
-            blocks: {
-              warmup: ['Dynamic warm-up, glute activation'],
-              main: ['Box jumps 4 x 4', 'Hip thrust 4 x 8', '1-arm row 4 x 8 / side', 'Single-leg RDL 3 x 8 / leg'],
-              finish: ['Pallof press 3 x 12 / side', 'Serve zones 35 reps']
-            }
-          },
-          {
-            name: 'Friday',
-            type: 'Game-speed attack day',
-            fun: 'Clutch round',
-            funDrill: 'Create a fake pressure scenario with a countdown and crowd noise from your phone. She gets 5 “match point” swings to finish the week.',
-            blocks: {
-              warmup: ['Footwork walk-through, arm swing timing'],
-              main: ['10 line swings at game speed', '10 cross swings at game speed', '10 off-speed shots', '20 sec on / 40 sec off shuttles x 10'],
-              finish: ['Cooldown', 'Rate fatigue honestly']
-            }
-          }
-        ]
-      },
-      {
-        week: 4,
-        goal: 'Consolidate gains, keep speed high, and avoid digging a fatigue hole.',
-        badges: ['Sharpen', 'Do not fry legs'],
-        days: [
-          {
-            name: 'Monday',
-            type: 'Power tune-up',
-            fun: 'Clean rep contest',
-            funDrill: 'Score each jump or lift rep 1-3 for quality. She tries to beat her best score average, not just work harder.',
-            blocks: {
-              warmup: ['Dynamic prep, 2 easy approach sets'],
-              main: ['Approach jumps 4 x 3', 'Goblet squat 3 x 6', 'RDL 3 x 6', 'Split squat 2 x 8 / leg'],
-              finish: ['Plank 3 x 30 sec', 'Shoulder band work 2 x 15']
-            }
-          },
-          {
-            name: 'Tuesday',
-            type: 'Quickness and reaction',
-            fun: 'Reaction roulette',
-            funDrill: 'Use cards, numbers, or emojis for each movement. Flip one and she reacts instantly. Add one silly wildcard movement for fun.',
-            blocks: {
-              warmup: ['Quick-feet line work, shuffle prep'],
-              main: ['10-yard starts x 6', 'Lateral shuffle 4 rounds', 'Reaction cone call-outs 6 reps'],
-              finish: ['Passing or serve targets 12-15 min']
-            }
-          },
-          {
-            name: 'Wednesday',
-            type: 'Recovery / mobility',
-            fun: 'Laugh-and-loosen day',
-            funDrill: 'Finish recovery with partner balance games, one-leg tosses, or seated pepper if space allows. Keep it playful, not intense.',
-            blocks: {
-              warmup: ['Easy cardio 10 min'],
-              main: ['Mobility flow 15 min', 'Scap and cuff series 2 x 12', 'Breathing reset'],
-              finish: ['Note what improved most over 4 weeks']
-            }
-          },
-          {
-            name: 'Thursday',
-            type: 'Strength maintenance',
-            fun: 'Bonus point serving',
-            funDrill: 'Give double points for the toughest target or weird call. It turns a normal serving block into a competitive game instantly.',
-            blocks: {
-              warmup: ['Glute activation and hops'],
-              main: ['Box jumps 3 x 4', 'Hip thrust 3 x 8', '1-arm row 3 x 8 / side', 'Single-leg RDL 2 x 8 / leg'],
-              finish: ['Core 8 min', 'Serve zones 25 reps']
-            }
-          },
-          {
-            name: 'Friday',
-            type: 'Performance test + skill closeout',
-            fun: 'Highlight reel day',
-            funDrill: 'Film 3 best reps, 1 goofy rep, and 1 celebration clip. Make the end of the block feel like a win, not a grind.',
-            blocks: {
-              warmup: ['Approach rhythm, smooth jumps'],
-              main: ['Test best approach touch', '20 best swings total', '20 sec on / 40 sec off shuttles x 6'],
-              finish: ['Log results', 'Set goal for next block']
-            }
-          }
-        ]
-      }
+      { week:1, goal:'Movement quality, landing mechanics, and building rhythm.', badges:['Base week','Technique first'], days:[
+        { name:'Monday', type:'Lower body power + strength', fun:'Beat the chalk mark', funDrill:'Give her 3 jump attempts to beat her best wall touch or chalk mark. If she wins, she picks the post-workout song.', blocks:{ warmup:['Dynamic warm-up, leg swings, ankle hops, lunges, band activation','3 x 5 easy approach jumps, smooth not max'], main:['Approach jumps 3 x 5','Goblet squat 3 x 8','RDL 3 x 8','Split squat 3 x 8 / leg'], finish:['Plank 3 x 30 sec','Pallof press 3 x 12 / side','Log knees, hips, energy'] } },
+        { name:'Tuesday', type:'Quickness + court movement', fun:'Mirror tag', funDrill:'Take turns leading 10-second mirror footwork battles. Add silly fake-outs and count who wins the most rounds.', blocks:{ warmup:['Mobility, skips, pogo hops, shuffle prep'], main:['10-yard sprints x 6','Lateral shuffle cone drill 4 rounds','Z-pattern court movement 5 reps'], finish:['Serve receive footwork 10 min','Easy band shoulder work 2 x 15'] } },
+        { name:'Wednesday', type:'Recovery + shoulder durability', fun:'Trick-shot recovery day', funDrill:'Finish with 5-10 goofy volleyball trick shots: seated set to target, one-knee toss to bucket, or behind-the-back catch and reset.', blocks:{ warmup:['Bike or brisk walk 10 min','Light mobility flow'], main:['Band Y-T-W series 3 x 10','External rotation 3 x 12','Side plank 3 x 25 sec / side'], finish:['Breathing reset 5 min','Write one thing that felt better this week'] } },
+        { name:'Thursday', type:'Posterior chain + jump mechanics', fun:'Serve target bingo', funDrill:'Create 4 court targets and let her call a bingo pattern. Every hit checks off a square. Misses mean a goofy dance before the next serve.', blocks:{ warmup:['Dynamic warm-up, glute activation, 2 x 10 line hops'], main:['Box jumps 3 x 5','Hip thrust 3 x 10','Single-leg RDL 3 x 8 / leg','1-arm row 3 x 10 / side'], finish:['Dead bug 3 x 8 / side','Serve targets 25 reps'] } },
+        { name:'Friday', type:'Volleyball skill + repeat-effort conditioning', fun:'Beat dad Friday', funDrill:'End with a competitive game to 7: target hits, toss-catch-react, or accuracy serving. Winner picks dessert, music, or recovery snack.', blocks:{ warmup:['Approach footwork walk-throughs 8 min'], main:['25 line attacks','25 cross-court attacks','20 roll shots / tips','20 sec on / 40 sec off court shuttles x 6'], finish:['Cooldown and shoulder stretch','Rate energy and soreness'] } }
+      ]},
+      { week:2, goal:'Add force production while keeping landings and shoulder control sharp.', badges:['Load up a little','Still clean'], days:[
+        { name:'Monday', type:'Power + squat emphasis', fun:'Jump ladder challenge', funDrill:'Make a ladder of touch targets. She climbs levels only if the landing is stuck clean for 2 seconds.', blocks:{ warmup:['Dynamic warm-up, hip openers, jump prep'], main:['Approach jumps 4 x 4','Front or goblet squat 4 x 6','RDL 3 x 8','Reverse lunge 3 x 8 / leg'], finish:['Plank 3 x 35 sec','Pallof press 3 x 12 / side'] } },
+        { name:'Tuesday', type:'Acceleration + lateral speed', fun:'Coach says', funDrill:'Run movement commands like Simon Says with volleyball stances, drops, shuffles, and fake verbal cues to force reactions and laughs.', blocks:{ warmup:['Sprint mechanics, skips, quick feet'], main:['10-yard starts x 8','Lateral cone shuffle 5 rounds','Block jump to defensive drop x 5 sets'], finish:['Serve or pass skill 12 min','Band shoulder reset'] } },
+        { name:'Wednesday', type:'Active recovery', fun:'Mobility draft', funDrill:'Let her draft 5 recovery moves from a list and build her own flow. Add one silly rule like doing one stretch while balancing on one foot.', blocks:{ warmup:['Walk, bike, or easy swim 12-15 min'], main:['Mobility flow 15 min','External rotation 3 x 12','Scap push-up 2 x 10'], finish:['Soft tissue / stretch','Short note on what felt tight'] } },
+        { name:'Thursday', type:'Posterior chain + upper-back strength', fun:'Medicine ball chaos', funDrill:'Alternate med-ball slams with fast reaction catches or goofy non-dominant hand tosses to keep it athletic and loose.', blocks:{ warmup:['Glute activation, ankle hops, med-ball prep'], main:['Med-ball slams 3 x 6','Hip thrust 4 x 8','Single-leg RDL 3 x 8 / leg','1-arm row 4 x 8 / side'], finish:['Side plank with leg lift 3 x 20 sec / side','Serve targets 30 reps'] } },
+        { name:'Friday', type:'Attacking volume + conditioning', fun:'Hot-zone game', funDrill:'Assign points to court zones. She has to score 15 before conditioning ends. Add bonus points for weird calls like rainbow shot or quiet feet winner.', blocks:{ warmup:['Approach rhythm + arm swing 10 min'], main:['30 full approaches','20 line swings','20 cross swings','20 sec on / 40 sec off court shuttles x 8'], finish:['Cooldown','Log best jump touch'] } }
+      ]},
+      { week:3, goal:'Turn the base into explosiveness and better repeat-effort under fatigue.', badges:['Build week','Intent matters'], days:[
+        { name:'Monday', type:'Max intent jump day', fun:'3-jump showdown', funDrill:'Each of you gets 3 max-effort jumps. Best clean jump wins. Loser does an embarrassing celebration for the winner.', blocks:{ warmup:['Dynamic prep, jump prep, ankle stiffness work'], main:['Approach jumps 5 x 3 max effort','Broad jump 3 x 4','Split squat 3 x 8 / leg','RDL 3 x 6'], finish:['Dead bug 3 x 10 / side','Band shoulder series 2 x 15'] } },
+        { name:'Tuesday', type:'Court speed + transition work', fun:'Chaos cone calls', funDrill:'Call random colors, numbers, or goofy words that correspond to movement patterns so she has to react fast and laugh a little.', blocks:{ warmup:['Quick-feet ladder or line work, hip mobility'], main:['10-yard accelerations x 6','Z-pattern court drill 6 reps','Block jump to drop to approach x 6 sets'], finish:['Serve receive or platform work 15 min'] } },
+        { name:'Wednesday', type:'Recovery + durability', fun:'Playlist mobility', funDrill:'She picks 3 songs. Mobility ends only when the playlist ends. One rule: each song needs one weird-but-safe movement challenge.', blocks:{ warmup:['Easy cardio 10 min'], main:['Mobility 15 min','Y-T-W series 3 x 12','External rotation 3 x 15','Side plank 3 x 30 sec'], finish:['Breathing reset and hydration check'] } },
+        { name:'Thursday', type:'Strength maintenance + posterior chain', fun:'Target-pressure serving', funDrill:'If she hits 3 targets in a row, you owe her a point. If she misses 3 in a row, she picks your next coaching nickname.', blocks:{ warmup:['Dynamic warm-up, glute activation'], main:['Box jumps 4 x 4','Hip thrust 4 x 8','1-arm row 4 x 8 / side','Single-leg RDL 3 x 8 / leg'], finish:['Pallof press 3 x 12 / side','Serve zones 35 reps'] } },
+        { name:'Friday', type:'Game-speed attack day', fun:'Clutch round', funDrill:'Create a fake pressure scenario with a countdown and crowd noise from your phone. She gets 5 match point swings to finish the week.', blocks:{ warmup:['Footwork walk-through, arm swing timing'], main:['10 line swings at game speed','10 cross swings at game speed','10 off-speed shots','20 sec on / 40 sec off shuttles x 10'], finish:['Cooldown','Rate fatigue honestly'] } }
+      ]},
+      { week:4, goal:'Consolidate gains, keep speed high, and avoid digging a fatigue hole.', badges:['Sharpen','Do not fry legs'], days:[
+        { name:'Monday', type:'Power tune-up', fun:'Clean rep contest', funDrill:'Score each jump or lift rep 1-3 for quality. She tries to beat her best score average, not just work harder.', blocks:{ warmup:['Dynamic prep, 2 easy approach sets'], main:['Approach jumps 4 x 3','Goblet squat 3 x 6','RDL 3 x 6','Split squat 2 x 8 / leg'], finish:['Plank 3 x 30 sec','Shoulder band work 2 x 15'] } },
+        { name:'Tuesday', type:'Quickness and reaction', fun:'Reaction roulette', funDrill:'Use cards, numbers, or emojis for each movement. Flip one and she reacts instantly. Add one silly wildcard movement for fun.', blocks:{ warmup:['Quick-feet line work, shuffle prep'], main:['10-yard starts x 6','Lateral shuffle 4 rounds','Reaction cone call-outs 6 reps'], finish:['Passing or serve targets 12-15 min'] } },
+        { name:'Wednesday', type:'Recovery / mobility', fun:'Laugh-and-loosen day', funDrill:'Finish recovery with partner balance games, one-leg tosses, or seated pepper if space allows. Keep it playful, not intense.', blocks:{ warmup:['Easy cardio 10 min'], main:['Mobility flow 15 min','Scap and cuff series 2 x 12','Breathing reset'], finish:['Note what improved most over 4 weeks'] } },
+        { name:'Thursday', type:'Strength maintenance', fun:'Bonus point serving', funDrill:'Give double points for the toughest target or weird call. It turns a normal serving block into a competitive game instantly.', blocks:{ warmup:['Glute activation and hops'], main:['Box jumps 3 x 4','Hip thrust 3 x 8','1-arm row 3 x 8 / side','Single-leg RDL 2 x 8 / leg'], finish:['Core 8 min','Serve zones 25 reps'] } },
+        { name:'Friday', type:'Performance test + skill closeout', fun:'Highlight reel day', funDrill:'Film 3 best reps, 1 goofy rep, and 1 celebration clip. Make the end of the block feel like a win, not a grind.', blocks:{ warmup:['Approach rhythm, smooth jumps'], main:['Test best approach touch','20 best swings total','20 sec on / 40 sec off shuttles x 6'], finish:['Log results','Set goal for next block'] } }
+      ]}
     ];
-
-    const storageKey = 'ainslee-volleyball-weeks-1-4-v2';
-    const defaultDayLog = () => ({ readiness: '', weight: '', touch: '', soreness: '', athleteNote: '', coachNote: '' });
-    const defaultState = {
-      checks: {},
-      dayLogs: {},
-      coachNotes: '',
-      athleteNotes: '',
-      touch: '',
-      energy: '',
-      soreness: ''
-    };
-
+    const storageKey = 'ainslee-defenders-mobility-v1';
+    const defaultDayLog = () => ({ readiness:'', weight:'', touch:'', soreness:'', athleteNote:'', coachNote:'' });
+    const defaultState = { checks:{}, dayLogs:{}, coachNotes:'', athleteNotes:'', touch:'', energy:'', soreness:'' };
     let state = loadState();
-
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(storageKey);
-        return raw ? { ...defaultState, ...JSON.parse(raw) } : { ...defaultState };
-      } catch {
-        return { ...defaultState };
-      }
-    }
-
-    function getDayKey(week, dayIndex) {
-      return `${week}-${dayIndex}`;
-    }
-
-    function getDayLog(week, dayIndex) {
-      const key = getDayKey(week, dayIndex);
-      if (!state.dayLogs[key]) state.dayLogs[key] = defaultDayLog();
-      return state.dayLogs[key];
-    }
-
-    function saveState(message = 'Saved in this browser.') {
-      localStorage.setItem(storageKey, JSON.stringify(state));
-      document.getElementById('saveStatus').textContent = message;
-      updateProgress();
-      hydrateFields();
-    }
-
-    function funBadge(label) {
-      return `<span class="badge" style="background: color-mix(in srgb, var(--color-purple) 14%, transparent); color: var(--color-purple);">Fun: ${label}</span>`;
-    }
-
-    function readinessBadge(readiness) {
-      if (readiness === 'green') return '<span class="badge success">Ready: Green</span>';
-      if (readiness === 'yellow') return '<span class="badge warning">Ready: Yellow</span>';
-      if (readiness === 'red') return '<span class="badge error">Ready: Red</span>';
-      return '<span class="badge">Readiness not set</span>';
-    }
-
-    function renderTabs() {
-      const topTabs = document.getElementById('topTabs');
-      const tabPanels = document.getElementById('tabPanels');
-      const sideTabs = document.getElementById('sideTabs');
-      topTabs.innerHTML = '';
-      tabPanels.innerHTML = '';
-      sideTabs.innerHTML = '';
-
-      const tabs = [{ key: 'home', label: 'Home' }, ...trainingPlan.map(week => ({ key: `week-${week.week}`, label: `Week ${week.week}` }))];
-      tabs.forEach((tab, index) => {
-        const topBtn = document.createElement('button');
-        topBtn.className = 'tab-btn' + (index === 0 ? ' active' : '');
-        topBtn.type = 'button';
-        topBtn.textContent = tab.label;
-        topBtn.dataset.tab = tab.key;
-        topTabs.appendChild(topBtn);
-
-        const sideBtn = document.createElement('button');
-        sideBtn.className = 'week-tab' + (index === 0 ? ' active' : '');
-        sideBtn.type = 'button';
-        sideBtn.textContent = tab.label;
-        sideBtn.dataset.tab = tab.key;
-        sideTabs.appendChild(sideBtn);
-      });
-
-      renderHomePanel(tabPanels);
-      trainingPlan.forEach(weekData => renderWeekPanel(tabPanels, weekData));
-
-      document.querySelectorAll('[data-tab]').forEach(btn => {
-        btn.addEventListener('click', () => activateTab(btn.dataset.tab));
-      });
-
-      document.querySelectorAll('[data-open-week]').forEach(btn => {
-        btn.addEventListener('click', () => activateTab(btn.dataset.openWeek));
-      });
-
-      document.querySelectorAll('[data-check-id]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const id = btn.dataset.checkId;
-          state.checks[id] = !state.checks[id];
-          saveState('Progress updated.');
-          const active = getActiveTab();
-          renderTabs();
-          activateTab(active);
-        });
-      });
-
-      document.querySelectorAll('[data-readiness]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const { week, day, readiness } = btn.dataset;
-          const log = getDayLog(week, day);
-          log.readiness = readiness;
-          saveState('Readiness updated.');
-          const active = getActiveTab();
-          renderTabs();
-          activateTab(active);
-        });
-      });
-
-      document.querySelectorAll('[data-save-day]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const { week, day } = btn.dataset;
-          const base = `${week}-${day}`;
-          const log = getDayLog(week, day);
-          log.weight = document.getElementById(`weight-${base}`).value.trim();
-          log.touch = document.getElementById(`touch-${base}`).value.trim();
-          log.soreness = document.getElementById(`soreness-${base}`).value.trim();
-          log.athleteNote = document.getElementById(`athlete-${base}`).value.trim();
-          log.coachNote = document.getElementById(`coach-${base}`).value.trim();
-          saveState(`Saved ${trainingPlan[week - 1].days[day].name} log.`);
-          const active = getActiveTab();
-          renderTabs();
-          activateTab(active);
-        });
-      });
-    }
-
-    function renderHomePanel(tabPanels) {
-      const totalSessions = trainingPlan.reduce((sum, week) => sum + week.days.length, 0);
-      const completeSessions = Object.values(state.checks).filter(Boolean).length;
-      const homePanel = document.createElement('section');
-      homePanel.className = 'tab-panel active';
-      homePanel.id = 'panel-home';
-      homePanel.innerHTML = `
-        <article class="week-card">
-          <div class="week-header">
-            <div>
-              <p class="small">Dashboard</p>
-              <h4 class="week-title">Overview and momentum</h4>
-              <p class="week-focus">This is the command center. Use it to see adherence, weekly completion, and whether the block is staying on track.</p>
-            </div>
-            <div class="badge-row">
-              <span class="badge success">${completeSessions}/${totalSessions} complete</span>
-              <span class="badge orange">Goal: 85%+</span>
-            </div>
-          </div>
-          <div class="summary-grid">
-            <div class="metric-card"><div class="metric-label">Block completion</div><div class="metric-value">${Math.round((completeSessions / totalSessions) * 100) || 0}%</div></div>
-            <div class="metric-card"><div class="metric-label">Best touch</div><div class="metric-value" style="font-size:var(--text-lg);">${state.touch || '—'}</div></div>
-            <div class="metric-card"><div class="metric-label">Energy / soreness</div><div class="metric-value" style="font-size:var(--text-lg);">${state.energy || '—'} / ${state.soreness || '—'}</div></div>
-          </div>
-        </article>
-      `;
-
-      const weekCards = document.createElement('div');
-      weekCards.className = 'weeks';
-      trainingPlan.forEach(weekData => {
-        const completedInWeek = weekData.days.filter((_, dayIndex) => state.checks[getDayKey(weekData.week, dayIndex)]).length;
-        const readinessSet = weekData.days.filter((_, dayIndex) => getDayLog(weekData.week, dayIndex).readiness).length;
-        const card = document.createElement('article');
-        card.className = 'day-card';
-        card.innerHTML = `
-          <div class="day-top">
-            <div>
-              <div class="day-name">Week ${weekData.week}</div>
-              <div class="day-label">${weekData.goal}</div>
-            </div>
-            <button class="pill-btn primary" type="button" data-open-week="week-${weekData.week}">Open</button>
-          </div>
-          <div class="progress-bar"><div class="progress-fill" style="width:${(completedInWeek / 5) * 100}%"></div></div>
-          <div class="badge-row">
-            <span class="badge success">${completedInWeek} of 5 complete</span>
-            <span class="badge">${readinessSet} readiness logs set</span>
-          </div>
-        `;
-        weekCards.appendChild(card);
-      });
-      homePanel.appendChild(weekCards);
-      tabPanels.appendChild(homePanel);
-    }
-
-    function renderWeekPanel(tabPanels, weekData) {
-      const completedInWeek = weekData.days.filter((_, dayIndex) => state.checks[getDayKey(weekData.week, dayIndex)]).length;
-      const article = document.createElement('section');
-      article.className = 'tab-panel';
-      article.id = `panel-week-${weekData.week}`;
-      article.innerHTML = `
-        <article class="week-card">
-          <div class="week-header">
-            <div>
-              <p class="small">Week ${weekData.week}</p>
-              <h4 class="week-title">${weekData.goal}</h4>
-              <p class="week-focus">Complete ${completedInWeek}/5 sessions. Keep the intensity honest and the mechanics cleaner than your competitors.</p>
-            </div>
-            <div class="badge-row">
-              ${weekData.badges.map((badge, idx) => `<span class="badge ${idx === 0 ? 'success' : 'orange'}">${badge}</span>`).join('')}
-            </div>
-          </div>
-          <div class="days"></div>
-        </article>
-      `;
-
-      const daysWrap = article.querySelector('.days');
-      weekData.days.forEach((day, dayIndex) => {
-        const id = getDayKey(weekData.week, dayIndex);
-        const checked = !!state.checks[id];
-        const log = getDayLog(weekData.week, dayIndex);
-        const dayCard = document.createElement('section');
-        dayCard.className = 'day-card';
-        dayCard.innerHTML = `
-          <div class="day-top">
-            <div>
-              <div class="day-name">${day.name}</div>
-              <div class="day-label">${day.type}</div>
-            </div>
-            <div class="badge-row">
-              ${readinessBadge(log.readiness)}
-              <button class="checkline" type="button" aria-pressed="${checked}" data-check-id="${id}">
-                <span class="day-check ${checked ? 'checked' : ''}">${checked ? '✓' : ''}</span>
-                <span>${checked ? 'Completed' : 'Mark complete'}</span>
-              </button>
-            </div>
-          </div>
-          <div class="block-grid">
-            <div class="micro-block">
-              <h5>Warm-up</h5>
-              <ul>${day.blocks.warmup.map(item => `<li>${item}</li>`).join('')}</ul>
-            </div>
-            <div class="micro-block">
-              <h5>Main work</h5>
-              <ul>${day.blocks.main.map(item => `<li>${item}</li>`).join('')}</ul>
-            </div>
-            <div class="micro-block">
-              <h5>Finish</h5>
-              <ul>${day.blocks.finish.map(item => `<li>${item}</li>`).join('')}</ul>
-            </div>
-          </div>
-          <div class="daily-grid">
-            <div class="mini-panel">
-              <div class="mini-title">Readiness and session markers</div>
-              <div class="readiness-row">
-                <button class="readiness-btn ${log.readiness === 'green' ? 'active green' : ''}" type="button" data-readiness="green" data-week="${weekData.week}" data-day="${dayIndex}">Green · push it</button>
-                <button class="readiness-btn ${log.readiness === 'yellow' ? 'active yellow' : ''}" type="button" data-readiness="yellow" data-week="${weekData.week}" data-day="${dayIndex}">Yellow · adjust</button>
-                <button class="readiness-btn ${log.readiness === 'red' ? 'active red' : ''}" type="button" data-readiness="red" data-week="${weekData.week}" data-day="${dayIndex}">Red · reduce load</button>
-              </div>
-              <div class="field-grid">
-                <div class="field">
-                  <label for="weight-${id}">Weights used</label>
-                  <input id="weight-${id}" type="text" value="${escapeHtml(log.weight)}" placeholder="Example: Goblet squat 35 x 8" />
-                </div>
-                <div class="field">
-                  <label for="touch-${id}">Jump touch</label>
-                  <input id="touch-${id}" type="text" value="${escapeHtml(log.touch)}" placeholder="Example: 9'1\&quot;" />
-                </div>
-                <div class="field">
-                  <label for="soreness-${id}">Soreness 1-10</label>
-                  <input id="soreness-${id}" type="number" min="1" max="10" step="0.1" value="${escapeHtml(log.soreness)}" placeholder="3" />
-                </div>
-              </div>
-            </div>
-            <div class="mini-panel">
-              <div class="mini-title">Separate notes</div>
-              <div class="field">
-                <label for="athlete-${id}">Ainslee note</label>
-                <textarea id="athlete-${id}" placeholder="What felt strong? What felt off?">${escapeHtml(log.athleteNote)}</textarea>
-              </div>
-              <div class="field">
-                <label for="coach-${id}">Coach / parent note</label>
-                <textarea id="coach-${id}" placeholder="What should change next session?">${escapeHtml(log.coachNote)}</textarea>
-              </div>
-              <div class="inline-actions">
-                <button class="pill-btn primary" type="button" data-save-day data-week="${weekData.week}" data-day="${dayIndex}">Save day log</button>
-                <span class="hint">Readiness saves instantly. Day fields save with this button.</span>
-              </div>
-            </div>
-          </div>
-        `;
-        daysWrap.appendChild(dayCard);
-      });
-
-      tabPanels.appendChild(article);
-    }
-
-    function getActiveTab() {
-      return document.querySelector('.tab-btn.active')?.dataset.tab || 'home';
-    }
-
-    function activateTab(tabKey) {
-      document.querySelectorAll('[data-tab]').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tabKey));
-      document.querySelectorAll('.tab-panel').forEach(panel => panel.classList.toggle('active', panel.id === `panel-${tabKey}`));
-    }
-
-    function updateProgress() {
-      const totalSessions = trainingPlan.reduce((sum, week) => sum + week.days.length, 0);
-      const completeSessions = Object.values(state.checks).filter(Boolean).length;
-      const percent = Math.round((completeSessions / totalSessions) * 100) || 0;
-      document.getElementById('overallPercent').textContent = `${percent}%`;
-      document.getElementById('overallBar').style.width = `${percent}%`;
-      document.getElementById('progressText').textContent = `${completeSessions} of ${totalSessions} sessions completed.`;
-      document.getElementById('bestTouch').textContent = state.touch || '—';
-      document.getElementById('avgEnergy').textContent = state.energy || '—';
-      document.getElementById('avgSoreness').textContent = state.soreness || '—';
-    }
-
-    function hydrateFields() {
-      document.getElementById('coachNotes').value = state.coachNotes;
-      document.getElementById('athleteNotes').value = state.athleteNotes;
-      document.getElementById('touchInput').value = state.touch;
-      document.getElementById('energyInput').value = state.energy;
-      document.getElementById('sorenessInput').value = state.soreness;
-    }
-
-    function bindControls() {
-      document.getElementById('saveLogBtn').addEventListener('click', () => {
-        state.coachNotes = document.getElementById('coachNotes').value.trim();
-        state.athleteNotes = document.getElementById('athleteNotes').value.trim();
-        state.touch = document.getElementById('touchInput').value.trim();
-        state.energy = document.getElementById('energyInput').value.trim();
-        state.soreness = document.getElementById('sorenessInput').value.trim();
-        saveState('Block notes saved.');
-        const active = getActiveTab();
-        renderTabs();
-        activateTab(active);
-      });
-
-      document.getElementById('resetBtn').addEventListener('click', () => {
-        if (!confirm('Reset all session checkmarks? Daily logs and notes stay unless you clear them manually.')) return;
-        state.checks = {};
-        saveState('All session checks reset.');
-        renderTabs();
-        activateTab('home');
-      });
-
-      document.getElementById('exportBtn').addEventListener('click', () => {
-        const rows = [['Week','Day','Completed','Readiness','Weights Used','Jump Touch','Soreness','Athlete Note','Coach Note']];
-        trainingPlan.forEach((week) => {
-          week.days.forEach((day, dayIndex) => {
-            const key = getDayKey(week.week, dayIndex);
-            const log = getDayLog(week.week, dayIndex);
-            rows.push([
-              week.week,
-              day.name,
-              state.checks[key] ? 'Yes' : 'No',
-              log.readiness || '',
-              log.weight || '',
-              log.touch || '',
-              log.soreness || '',
-              (log.athleteNote || '').replace(/\n/g, ' '),
-              (log.coachNote || '').replace(/\n/g, ' ')
-            ]);
-          });
-        });
-        rows.push([]);
-        rows.push(['Block best approach touch', state.touch || '']);
-        rows.push(['Block average energy', state.energy || '']);
-        rows.push(['Block average soreness', state.soreness || '']);
-        rows.push(['Coach block notes', (state.coachNotes || '').replace(/\n/g, ' ')]);
-        rows.push(['Athlete block notes', (state.athleteNotes || '').replace(/\n/g, ' ')]);
-        const csv = rows.map(row => row.map(cell => `"${String(cell ?? '').replace(/"/g, '""')}"`).join(',')).join('\n');
-        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'ainslee-weeks-1-4-full-log.csv';
-        a.click();
-        URL.revokeObjectURL(url);
-      });
-
-      const toggle = document.querySelector('[data-theme-toggle]');
-      let mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-      document.documentElement.setAttribute('data-theme', mode);
-      updateThemeIcon(toggle, mode);
-      toggle.addEventListener('click', () => {
-        mode = mode === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', mode);
-        updateThemeIcon(toggle, mode);
-      });
-    }
-
-    function updateThemeIcon(toggle, mode) {
-      toggle.innerHTML = mode === 'dark'
-        ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>'
-        : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
-    }
-
-    function escapeHtml(value) {
-      return String(value || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
-    renderTabs();
-    bindControls();
-    hydrateFields();
-    updateProgress();
-    activateTab('home');
+    function loadState(){ try{ const raw=localStorage.getItem(storageKey); return raw?{...defaultState,...JSON.parse(raw)}:{...defaultState}; } catch { return {...defaultState}; } }
+    function getDayKey(week, dayIndex){ return `${week}-${dayIndex}`; }
+    function getDayLog(week, dayIndex){ const key=getDayKey(week, dayIndex); if(!state.dayLogs[key]) state.dayLogs[key]=defaultDayLog(); return state.dayLogs[key]; }
+    function saveState(message='Saved in this browser.'){ localStorage.setItem(storageKey, JSON.stringify(state)); document.getElementById('saveStatus').textContent = message; updateProgress(); hydrateFields(); }
+    function funBadge(label){ return `<span class="badge" style="background: color-mix(in srgb, var(--color-purple) 14%, transparent); color: var(--color-purple);">Fun: ${label}</span>`; }
+    function readinessBadge(readiness){ if(readiness==='green') return '<span class="badge success">Ready: Green</span>'; if(readiness==='yellow') return '<span class="badge warning">Ready: Yellow</span>'; if(readiness==='red') return '<span class="badge error">Ready: Red</span>'; return '<span class="badge">Readiness not set</span>'; }
+    function escapeHtml(value){ return String(value||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+    function renderTabs(){ const topTabs=document.getElementById('topTabs'), tabPanels=document.getElementById('tabPanels'), sideTabs=document.getElementById('sideTabs'); topTabs.innerHTML=''; tabPanels.innerHTML=''; sideTabs.innerHTML=''; const tabs=[{key:'home',label:'Home'},{key:'mobility',label:'Mobility'},...trainingPlan.map(week=>({key:`week-${week.week}`,label:`Week ${week.week}`}))]; tabs.forEach((tab,index)=>{ const topBtn=document.createElement('button'); topBtn.className='tab-btn'+(index===0?' active':''); topBtn.type='button'; topBtn.textContent=tab.label; topBtn.dataset.tab=tab.key; topTabs.appendChild(topBtn); const sideBtn=document.createElement('button'); sideBtn.className='week-tab'+(index===0?' active':''); sideBtn.type='button'; sideBtn.textContent=tab.label; sideBtn.dataset.tab=tab.key; sideTabs.appendChild(sideBtn); }); renderHomePanel(tabPanels); renderMobilityPanel(tabPanels); trainingPlan.forEach(weekData=>renderWeekPanel(tabPanels, weekData)); document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>activateTab(btn.dataset.tab))); document.querySelectorAll('[data-open-week]').forEach(btn=>btn.addEventListener('click',()=>activateTab(btn.dataset.openWeek))); document.querySelectorAll('[data-check-id]').forEach(btn=>btn.addEventListener('click',()=>{ const id=btn.dataset.checkId; state.checks[id]=!state.checks[id]; saveState('Progress updated.'); const active=getActiveTab(); renderTabs(); activateTab(active); })); document.querySelectorAll('[data-readiness]').forEach(btn=>btn.addEventListener('click',()=>{ const {week,day,readiness}=btn.dataset; const log=getDayLog(week,day); log.readiness=readiness; saveState('Readiness updated.'); const active=getActiveTab(); renderTabs(); activateTab(active); })); document.querySelectorAll('[data-save-day]').forEach(btn=>btn.addEventListener('click',()=>{ const {week,day}=btn.dataset; const base=`${week}-${day}`; const log=getDayLog(week,day); log.weight=document.getElementById(`weight-${base}`).value.trim(); log.touch=document.getElementById(`touch-${base}`).value.trim(); log.soreness=document.getElementById(`soreness-${base}`).value.trim(); log.athleteNote=document.getElementById(`athlete-${base}`).value.trim(); log.coachNote=document.getElementById(`coach-${base}`).value.trim(); saveState(`Saved ${trainingPlan[week-1].days[day].name} log.`); const active=getActiveTab(); renderTabs(); activateTab(active); })); }
+    function renderHomePanel(tabPanels){ const totalSessions=trainingPlan.reduce((sum,week)=>sum+week.days.length,0), completeSessions=Object.values(state.checks).filter(Boolean).length; const homePanel=document.createElement('section'); homePanel.className='tab-panel active'; homePanel.id='panel-home'; homePanel.innerHTML=`<article class="week-card"><div class="week-header"><div><p class="small">Dashboard</p><h4 class="week-title">Overview and momentum</h4><p class="week-focus">This is the command center. Use it to see adherence, weekly completion, and whether the block is staying on track.</p></div><div class="badge-row"><span class="badge success">${completeSessions}/${totalSessions} complete</span><span class="badge orange">Goal: 85%+</span></div></div><div class="summary-grid"><div class="metric-card"><div class="metric-label">Block completion</div><div class="metric-value">${Math.round((completeSessions/totalSessions)*100)||0}%</div></div><div class="metric-card"><div class="metric-label">Best touch</div><div class="metric-value" style="font-size:var(--text-lg);">${state.touch||'—'}</div></div><div class="metric-card"><div class="metric-label">Energy / soreness</div><div class="metric-value" style="font-size:var(--text-lg);">${state.energy||'—'} / ${state.soreness||'—'}</div></div></div></article>`; const weekCards=document.createElement('div'); weekCards.className='weeks'; trainingPlan.forEach(weekData=>{ const completedInWeek=weekData.days.filter((_,dayIndex)=>state.checks[getDayKey(weekData.week,dayIndex)]).length; const readinessSet=weekData.days.filter((_,dayIndex)=>getDayLog(weekData.week,dayIndex).readiness).length; const card=document.createElement('article'); card.className='day-card'; card.innerHTML=`<div class="day-top"><div><div class="day-name">Week ${weekData.week}</div><div class="day-label">${weekData.goal}</div></div><button class="pill-btn primary" type="button" data-open-week="week-${weekData.week}">Open</button></div><div class="progress-bar"><div class="progress-fill" style="width:${(completedInWeek/5)*100}%"></div></div><div class="badge-row"><span class="badge success">${completedInWeek} of 5 complete</span><span class="badge">${readinessSet} readiness logs set</span></div>`; weekCards.appendChild(card); }); homePanel.appendChild(weekCards); tabPanels.appendChild(homePanel); }
+    function renderMobilityPanel(tabPanels){ const panel=document.createElement('section'); panel.className='tab-panel'; panel.id='panel-mobility'; panel.innerHTML=`<article class="week-card"><div class="week-header"><div><p class="small">Pliability system</p><h4 class="week-title">Mobility & recovery standards</h4><p class="week-focus">Use these short routines to keep ankles, knees, hips and shoulders happy so the work you do actually sticks.</p></div><div class="badge-row"><span class="badge success">Daily 8–12 min</span><span class="badge orange">Non-negotiable</span></div></div><div class="mobility-grid"><section class="mobility-card"><h4>Pre-practice primer</h4><p class="mobility-note">3–5 minutes before any session. Move, don’t stretch-and-hold.</p><ul class="mobility-list"><li>• 10 knee-over-toe rocks / leg</li><li>• 10 calf pulses / leg</li><li>• 8 lateral lunges with reach / side</li><li>• 8 squat-to-stand with T-spine reach</li><li>• 10 arm circles each way + 10 band pull-aparts</li></ul></section><section class="mobility-card"><h4>Post-practice reset</h4><p class="mobility-note">5–8 minutes after training or games. Breathe through the positions.</p><ul class="mobility-list"><li>• 30s calf stretch off a step / leg</li><li>• 30s couch stretch / leg</li><li>• 30s adductor rock-back / side</li><li>• 8–10 open books / side</li><li>• 10 wall slides + 10 band external rotations</li><li>• 1–2 minutes nose-only breathing on the floor</li></ul></section><section class="mobility-card"><h4>Recovery day flow</h4><p class="mobility-note">15–20 minutes on lighter days. Goal: leave feeling better than you started.</p><ul class="mobility-list"><li>• 5 min easy walk or bike</li><li>• 8–10 min full-body mobility (hips, T-spine, ankles)</li><li>• 2 sets: Y-T-W band series x 10 each</li><li>• 60s per side: glute / hip stretch of choice</li><li>• Optional: 3–5 min foam roll (quads, glutes, calves)</li></ul></section></div><div class="mini-panel"><div class="mini-title">Daily checklist</div><div class="mobility-list"><label class="pill-check"><input type="checkbox"> Pre-practice primer done</label><label class="pill-check"><input type="checkbox"> Post-practice reset done</label><label class="pill-check"><input type="checkbox"> Recovery flow this week</label></div><p class="mobility-note">Use these checks as a reminder, not pressure. The win is consistency over the whole block, not perfection in a single week.</p></div></article>`; tabPanels.appendChild(panel); }
+    function renderWeekPanel(tabPanels, weekData){ const completedInWeek=weekData.days.filter((_,dayIndex)=>state.checks[getDayKey(weekData.week,dayIndex)]).length; const article=document.createElement('section'); article.className='tab-panel'; article.id=`panel-week-${weekData.week}`; article.innerHTML=`<article class="week-card"><div class="week-header"><div><p class="small">Week ${weekData.week}</p><h4 class="week-title">${weekData.goal}</h4><p class="week-focus">Complete ${completedInWeek}/5 sessions. Keep the intensity honest and the mechanics cleaner than your competitors.</p></div><div class="badge-row">${weekData.badges.map((badge,idx)=>`<span class="badge ${idx===0?'success':'orange'}">${badge}</span>`).join('')}</div></div><div class="days"></div></article>`; const daysWrap=article.querySelector('.days'); weekData.days.forEach((day,dayIndex)=>{ const id=getDayKey(weekData.week,dayIndex), checked=!!state.checks[id], log=getDayLog(weekData.week,dayIndex); const dayCard=document.createElement('section'); dayCard.className='day-card'; dayCard.innerHTML=`<div class="day-top"><div><div class="day-name">${day.name}</div><div class="day-label">${day.type}</div></div><div class="badge-row">${readinessBadge(log.readiness)}<button class="checkline" type="button" aria-pressed="${checked}" data-check-id="${id}"><span class="day-check ${checked?'checked':''}">${checked?'✓':''}</span><span>${checked?'Completed':'Mark complete'}</span></button></div></div><div class="badge-row">${funBadge(day.fun)}</div><div class="mini-panel"><div class="mini-title">Fun add-on</div><div>${day.funDrill}</div></div><div class="block-grid"><div class="micro-block"><h5>Warm-up</h5><ul>${day.blocks.warmup.map(item=>`<li>${item}</li>`).join('')}</ul></div><div class="micro-block"><h5>Main work</h5><ul>${day.blocks.main.map(item=>`<li>${item}</li>`).join('')}</ul></div><div class="micro-block"><h5>Finish</h5><ul>${day.blocks.finish.map(item=>`<li>${item}</li>`).join('')}</ul></div></div><div class="daily-grid"><div class="mini-panel"><div class="mini-title">Readiness and session markers</div><div class="readiness-row"><button class="readiness-btn ${log.readiness==='green'?'active green':''}" type="button" data-readiness="green" data-week="${weekData.week}" data-day="${dayIndex}">Green · push it</button><button class="readiness-btn ${log.readiness==='yellow'?'active yellow':''}" type="button" data-readiness="yellow" data-week="${weekData.week}" data-day="${dayIndex}">Yellow · adjust</button><button class="readiness-btn ${log.readiness==='red'?'active red':''}" type="button" data-readiness="red" data-week="${weekData.week}" data-day="${dayIndex}">Red · reduce load</button></div><div class="field-grid"><div class="field"><label for="weight-${id}">Weights used</label><input id="weight-${id}" type="text" value="${escapeHtml(log.weight)}" placeholder="Example: Goblet squat 35 x 8" /></div><div class="field"><label for="touch-${id}">Jump touch</label><input id="touch-${id}" type="text" value="${escapeHtml(log.touch)}" placeholder="Example: 9'1\&quot;" /></div><div class="field"><label for="soreness-${id}">Soreness 1-10</label><input id="soreness-${id}" type="number" min="1" max="10" step="0.1" value="${escapeHtml(log.soreness)}" placeholder="3" /></div></div></div><div class="mini-panel"><div class="mini-title">Separate notes</div><div class="field"><label for="athlete-${id}">Ainslee note</label><textarea id="athlete-${id}" placeholder="What felt strong? What felt off?">${escapeHtml(log.athleteNote)}</textarea></div><div class="field"><label for="coach-${id}">Coach / parent note</label><textarea id="coach-${id}" placeholder="What should change next session?">${escapeHtml(log.coachNote)}</textarea></div><div class="inline-actions"><button class="pill-btn primary" type="button" data-save-day data-week="${weekData.week}" data-day="${dayIndex}">Save day log</button><span class="hint">Readiness saves instantly. Day fields save with this button.</span></div></div></div>`; daysWrap.appendChild(dayCard); }); tabPanels.appendChild(article); }
+    function getActiveTab(){ return document.querySelector('.tab-btn.active')?.dataset.tab || 'home'; }
+    function activateTab(tabKey){ document.querySelectorAll('[data-tab]').forEach(btn=>btn.classList.toggle('active', btn.dataset.tab===tabKey)); document.querySelectorAll('.tab-panel').forEach(panel=>panel.classList.toggle('active', panel.id===`panel-${tabKey}`)); }
+    function updateProgress(){ const totalSessions=trainingPlan.reduce((sum,week)=>sum+week.days.length,0), completeSessions=Object.values(state.checks).filter(Boolean).length, percent=Math.round((completeSessions/totalSessions)*100)||0; document.getElementById('overallPercent').textContent=`${percent}%`; document.getElementById('overallBar').style.width=`${percent}%`; document.getElementById('progressText').textContent=`${completeSessions} of ${totalSessions} sessions completed.`; document.getElementById('bestTouch').textContent=state.touch||'—'; document.getElementById('avgEnergy').textContent=state.energy||'—'; document.getElementById('avgSoreness').textContent=state.soreness||'—'; }
+    function hydrateFields(){ document.getElementById('coachNotes').value=state.coachNotes; document.getElementById('athleteNotes').value=state.athleteNotes; document.getElementById('touchInput').value=state.touch; document.getElementById('energyInput').value=state.energy; document.getElementById('sorenessInput').value=state.soreness; }
+    function bindControls(){ document.getElementById('saveLogBtn').addEventListener('click',()=>{ state.coachNotes=document.getElementById('coachNotes').value.trim(); state.athleteNotes=document.getElementById('athleteNotes').value.trim(); state.touch=document.getElementById('touchInput').value.trim(); state.energy=document.getElementById('energyInput').value.trim(); state.soreness=document.getElementById('sorenessInput').value.trim(); saveState('Block notes saved.'); const active=getActiveTab(); renderTabs(); activateTab(active); }); document.getElementById('resetBtn').addEventListener('click',()=>{ if(!confirm('Reset all session checkmarks? Daily logs and notes stay unless you clear them manually.')) return; state.checks={}; saveState('All session checks reset.'); renderTabs(); activateTab('home'); }); document.getElementById('exportBtn').addEventListener('click',()=>{ const rows=[['Week','Day','Completed','Readiness','Weights Used','Jump Touch','Soreness','Athlete Note','Coach Note']]; trainingPlan.forEach((week)=>week.days.forEach((day,dayIndex)=>{ const key=getDayKey(week.week,dayIndex), log=getDayLog(week.week,dayIndex); rows.push([week.week,day.name,state.checks[key]?'Yes':'No',log.readiness||'',log.weight||'',log.touch||'',log.soreness||'',(log.athleteNote||'').replace(/\n/g,' '),(log.coachNote||'').replace(/\n/g,' ')]); })); rows.push([]); rows.push(['Block best approach touch',state.touch||'']); rows.push(['Block average energy',state.energy||'']); rows.push(['Block average soreness',state.soreness||'']); rows.push(['Coach block notes',(state.coachNotes||'').replace(/\n/g,' ')]); rows.push(['Athlete block notes',(state.athleteNotes||'').replace(/\n/g,' ')]); const csv=rows.map(row=>row.map(cell=>`"${String(cell??'').replace(/"/g,'""')}"`).join(',')).join('\n'); const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'}), url=URL.createObjectURL(blob), a=document.createElement('a'); a.href=url; a.download='ainslee-weeks-1-4-full-log.csv'; a.click(); URL.revokeObjectURL(url); }); const toggle=document.querySelector('[data-theme-toggle]'); let mode=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; document.documentElement.setAttribute('data-theme',mode); toggle.textContent=mode==='dark'?'☀':'☾'; toggle.addEventListener('click',()=>{ mode=mode==='dark'?'light':'dark'; document.documentElement.setAttribute('data-theme',mode); toggle.textContent=mode==='dark'?'☀':'☾'; }); }
+    renderTabs(); bindControls(); hydrateFields(); updateProgress(); activateTab('home');
   </script>
 </body>
 </html>
